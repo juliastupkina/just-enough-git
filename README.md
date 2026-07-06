@@ -406,3 +406,4 @@ Here's a list of commands you need when working with branches:
 * `git rebase --abort`: Abort rebasing
 
 With these commands, you should be able to work with the development team and git!
+# just-enough-git
